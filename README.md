@@ -1,0 +1,2 @@
+# .github
+Curiova ORG templates
